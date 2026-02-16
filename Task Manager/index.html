@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Task Manager — Hello Kitty Theme</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Task Manager</h1>
+    <p class="subtitle">Add • Edit • Delete • Filter • Theme (JS will make these work)</p>
+  </header>
+
+  <section id="add-section" aria-labelledby="add-heading">
+    <h2 id="add-heading">Add New Task</h2>
+
+    <label for="titleInput">Title</label>
+    <input id="titleInput" type="text" name="title" placeholder="Task title">
+
+    <label for="descInput">Description</label>
+    <textarea id="descInput" name="description" placeholder="Short description"></textarea>
+
+    <label for="priorityInput">Priority</label>
+    <select id="priorityInput" name="priority">
+      <option>High</option>
+      <option selected>Medium</option>
+      <option>Low</option>
+    </select>
+
+    <div class="form-actions">
+      <button id="addBtn" type="button">Add Task</button>
+      <button id="clearBtn" type="button">Clear</button>
+      <button id="toggleTheme" type="button">Toggle Theme</button>
+    </div>
+  </section>
+
+  <hr>
+
+  <section id="filter-section" aria-labelledby="filter-heading">
+    <h2 id="filter-heading">Filter</h2>
+    <label for="filterSelect">Show</label>
+    <select id="filterSelect" name="filter">
+      <option value="all">All</option>
+      <option value="High">High</option>
+      <option value="Medium">Medium</option>
+      <option value="Low">Low</option>
+    </select>
+
+    <label for="searchInput">Search</label>
+    <input id="searchInput" type="search" placeholder="Search tasks...">
+  </section>
+
+  <hr>
+
+  <section id="tasks-section" aria-labelledby="tasks-heading">
+    <h2 id="tasks-heading">Tasks</h2>
+    <div id="taskList" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <p class="foot-note">Assignment: Add / Edit / Delete tasks, theme toggle, filter, save to localStorage (JS required)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
